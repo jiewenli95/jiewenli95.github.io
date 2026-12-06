@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <style>
+    .k { stroke: #14110f; fill: #ffffff; }
+    .u { fill: #1d2bd8; }
+    @media (prefers-color-scheme: dark) {
+      .k { stroke: #ecebf2; fill: #0d0e18; }
+      .u { fill: #9aa2ff; }
+    }
+  </style>
+  <line x1="16" y1="1" x2="16" y2="12" class="k" stroke-width="2"/>
+  <path d="M16 10 C 23 13 24 19 16 30 C 8 19 9 13 16 10 Z" class="k" stroke-width="2"/>
+  <path d="M16 10 C 23 13 24 19 16 30 C 19 21 19 14 16 10 Z" class="u"/>
+</svg>
